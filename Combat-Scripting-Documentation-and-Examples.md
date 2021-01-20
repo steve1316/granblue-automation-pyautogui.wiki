@@ -81,3 +81,18 @@ Turn 15:
     summon(4)
 end
 ```
+
+* I want to use one skill each turn as I know that these skills and/or Summon will eliminate the wave in one hit.
+```
+Turn 1:
+    character1.useSkill(4)
+end
+
+Turn 1:
+    summon(6)
+end
+
+Turn 1:
+    character2.useSkill(1)
+end
+```
