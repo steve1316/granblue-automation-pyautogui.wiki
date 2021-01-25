@@ -50,6 +50,18 @@ exit
 ```
 * `exit` Signal the program to leave the Raid without retreating. Used commonly while farming multiple Raids.
 
+```
+Turn 5:
+    character1.useSkill(2)
+    enableFullAuto
+end
+
+Turn 6:
+    character1.useSkill(1)
+end
+```
+* `enableFullAuto` Enables Full Auto for the rest of the fight. Note that every command after `enableFullAuto` will be ignored as the program will let the game's logic take over from here. The program will now wait until the user reaches the Quest Results Screen or the party is wiped.
+
 ## Common Use Cases
 
 * I want to one-punch raids in Turn 1 and then leave in order to continue looking for more Raids.
@@ -94,5 +106,18 @@ end
 
 Turn 1:
     character2.useSkill(1)
+end
+```
+
+* I want to turn on Full Auto after I set my skills on Turn 1.
+```
+Turn 1:
+    summon(6)
+    character1.useSkill(4).useSkill(3).useSkill(2)
+    character3.useSkill(3)
+    character2.useSkill(1).useSkill(4)
+    character1.useSkill(1)
+    character3.useSkill(1)
+    enableFullAuto
 end
 ```
