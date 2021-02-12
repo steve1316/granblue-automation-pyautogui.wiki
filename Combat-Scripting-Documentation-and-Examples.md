@@ -62,6 +62,15 @@ end
 ```
 * `enableFullAuto` Enables Full Auto for the rest of the fight. Note that every command after `enableFullAuto` will be ignored as the program will let the game's logic take over from here. The program will now wait until the user reaches the Quest Results Screen or the party is wiped.
 
+```
+Turn 1:
+    requestBackup
+    tweetBackup
+end
+```
+* `requestBackup` Requests backup without Twitter.
+* `tweetBackup` Requests backup via Twitter.
+
 ## Common Use Cases
 
 * I want to one-punch raids in Turn 1 and then leave in order to continue looking for more Raids.
