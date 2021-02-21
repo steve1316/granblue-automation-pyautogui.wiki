@@ -1,4 +1,4 @@
-# List of Supported Quests, Special, Coop, and Raid Missions and their Farmable Items
+# List of Supported Quests, Special, Coop, Raid, Event, and Dread Barrage Missions and their Farmable Items
 
 This is a list of supported missions and their farmable items. Alongside the list are the template images, styled 35x30, that are used to match on your screen via OCR operations.
 
