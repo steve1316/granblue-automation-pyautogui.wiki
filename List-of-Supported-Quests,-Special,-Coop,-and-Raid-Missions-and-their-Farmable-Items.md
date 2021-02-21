@@ -485,3 +485,9 @@ This is a list of supported missions and their farmable items. Alongside the lis
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Phronesis%20Anima.png" height="35" width="30" /> Phronesis Anima
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Dark%20Thrasher.png" height="35" width="30" /> Dark Thrasher
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Master%20Bamboo%20Sword.png" height="35" width="30" /> Master Bamboo Sword
+
+### Event, Event (Token Drawboxes), and Dread Barrage
+* Repeated Runs
+
+* For Dread Barrage
+  * 1 star, 2 star, 3 star, 4 star, and 5 star missions
