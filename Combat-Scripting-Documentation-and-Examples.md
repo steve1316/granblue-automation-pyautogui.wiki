@@ -11,10 +11,19 @@ The following are the supported keywords that you can use to craft your own comb
 ``` 
 Turn 1:
     // Commands for Turn 1 go here.
+    character1.useSkill(2).useSkill(1)
+    character3.useSkill(2)
+    summon(6)
+    character1.useSkill(3)
 end
 
 Turn 5:
-    // Commands for Turn 5 go here.
+    # Commands for Turn 5 go here.
+    summon(5)
+end
+
+Turn 10:
+    exit
 end
 ```
 * `#` or `//` are recognized as comments in the scripts and will not interfere with the flow of the application.
@@ -23,52 +32,27 @@ end
 
 * `end` Closes the "Turn" block and signals to the program that the commands encapsulated by the keyword, `Turn #:`, should be taken in that turn only. It does this by attacking to end the current turn.
 
-```
-Turn 3:
-    character1.useSkill(2)
-    character4.useSkill(4).useSkill(3).useSkill(1)
-end
-```
 * `character#` Choose the target character in positions 1, 2, 3 or 4 that will perform the action following after it.
+
 * `character#.useSkill(#)` The targeted character will use their skill in positions 1, 2, 3 or 4.
+
 * `character#.useSkill(#).useSkill(#)...` The targeted character will use their skills in order from left to right. So in the example above, character 4 will use their 4th skill, then their 3rd skill, and finally their 1st skill.
 
-```
-Turn 2:
-    summon(6)
-    character2.useSkill(1)
-end
-```
-* `summon(#)` Envoke the summon in positions 1, 2, 3, 4, 5 or 6.
+* `summon(#)` Invoke the summon in positions 1, 2, 3, 4, 5 or 6.
 
-```
-Turn 10:
-    character1.useSkill(4)
-end
-
-exit
-```
-* `exit` Signal the program to leave the Raid without retreating. Used commonly while farming multiple Raids.
+* `exit` Signal the program to leave the Raid without retreating. Used commonly while farming multiple Raids at the same time.
 
 ```
 Turn 5:
-    character1.useSkill(2)
+    requestBackup
+    tweetBackup
     enableFullAuto
-end
-
-Turn 6:
-    character1.useSkill(1)
 end
 ```
 * `enableFullAuto` Enables Full Auto for the rest of the fight. Note that every command after `enableFullAuto` will be ignored as the program will let the game's logic take over from here. The program will now wait until the user reaches the Quest Results Screen or the party is wiped.
 
-```
-Turn 1:
-    requestBackup
-    tweetBackup
-end
-```
 * `requestBackup` Requests backup without Twitter.
+
 * `tweetBackup` Requests backup via Twitter.
 
 ## Common Use Cases
