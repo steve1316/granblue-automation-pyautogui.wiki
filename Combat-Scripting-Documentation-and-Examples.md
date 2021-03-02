@@ -46,10 +46,12 @@ end
 Turn 5:
     requestBackup
     tweetBackup
-    enableFullAuto
+    enableFullAuto // Or enableSemiAuto
 end
 ```
-* `enableFullAuto` Enables Full Auto for the rest of the fight. Note that every command after `enableFullAuto` will be ignored as the program will let the game's logic take over from here. The program will now wait until the user reaches the Quest Results Screen or the party is wiped.
+* `enableFullAuto` Enables Full Auto for the rest of the fight. Note that every command after `enableFullAuto` will be ignored as the program will let the game's logic take over from here. The program will now wait until the user reaches the Quest Results Screen or the party is wiped. In the event that it failed to enable Full Auto, it will fallback to enabling Semi Auto instead.
+
+* `enableSemiAuto` Enables Semi Auto for the rest of the fight. The same logic that applies to `enableFullAuto` applies for this command as well. In the event that it failed to enable Semi Auto, it will fallback to enabling Full Auto instead.
 
 * `requestBackup` Requests backup without Twitter.
 
