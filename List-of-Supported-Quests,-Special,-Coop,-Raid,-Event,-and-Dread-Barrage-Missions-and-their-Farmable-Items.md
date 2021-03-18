@@ -28,7 +28,7 @@ This is a list of supported missions and their farmable items. Alongside the lis
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Coarse%20Alluvium.png" height="35" width="30" /> Coarse Alluvium
 
 ### Albion Citadel
-* I Challege You!
+* I Challenge You!
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Falcon%20Feather.png" height="35" width="30" /> Falcon Feather
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Spring%20Water%20Jug.png" height="35" width="30" /> Spring Water Jug
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Vermilion%20Stone.png" height="35" width="30" /> Vermilion Stone
