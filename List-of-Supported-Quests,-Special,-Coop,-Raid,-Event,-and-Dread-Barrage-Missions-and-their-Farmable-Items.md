@@ -369,6 +369,9 @@ This is a list of supported missions and their farmable items. Alongside the lis
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Abyss%20Gaze.png" height="35" width="30" /> Abyss Gaze
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Zechariah.png" height="35" width="30" /> Zechariah
 
+* Lvl 110 Rose Queen
+  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Rose%20Petal.png" height="35" width="30" /> Rose Petal
+
 * Lvl 100 Grand Order
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Azure%20Feather.png" height="35" width="30" /> Azure Feather
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Heavenly%20Horn.png" height="35" width="30" /> Heavenly Horn
