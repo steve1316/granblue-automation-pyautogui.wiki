@@ -369,6 +369,18 @@ This is a list of supported missions and their farmable items. Alongside the lis
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Abyss%20Gaze.png" height="35" width="30" /> Abyss Gaze
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Zechariah.png" height="35" width="30" /> Zechariah
 
+* Lvl 100 Michael
+  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Michael%20Anima.png" height="35" width="30" /> Michael Anima
+
+* Lvl 100 Gabriel
+  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gabriel%20Anima.png" height="35" width="30" /> Gabriel Anima
+
+* Lvl 100 Uriel
+  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Uriel%20Anima.png" height="35" width="30" /> Uriel Anima
+
+* Lvl 100 Raphael
+  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Raphael%20Anima.png" height="35" width="30" /> Raphael Anima
+
 * Lvl 110 Rose Queen
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Rose%20Petal.png" height="35" width="30" /> Rose Petal
 
@@ -485,6 +497,24 @@ This is a list of supported missions and their farmable items. Alongside the lis
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Hermanubis.png" height="35" width="30" /> Hermanubis
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Scales%20of%20Dominion.png" height="35" width="30" /> Scales of Dominion
 
+* Lvl 200 Wilnas
+  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Wilnas's%20Finger.png" height="35" width="30" /> Wilnas's Finger
+
+* Lvl 200 Wamdus
+  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Wamdus's%20Cnidocyte.png" height="35" width="30" /> Wamdus's Cnidocyte
+
+* Lvl 200 Galleon
+  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Galleon's%20Jaw.png" height="35" width="30" /> Galleon's Jaw
+
+* Lvl 200 Ewiyar
+  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ewiyar's%20Beak.png" height="35" width="30" /> Ewiyar's Beak
+
+* Lvl 200 Lu Woh
+  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Lu%20Woh's%20Horn.png" height="35" width="30" /> Lu Woh's Horn
+
+* Lvl 200 Fediel
+  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Fediel's%20Spine.png" height="35" width="30" /> Fediel's Spine
+
 * Lvl 150 Tiamat Malice
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Tiamat%20Malice%20Anima.png" height="35" width="30" /> Tiamat Malice Anima
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Hatsoii%C5%82ha%C5%82.png" height="35" width="30" /> Hatsoiiłhał
@@ -499,6 +529,11 @@ This is a list of supported missions and their farmable items. Alongside the lis
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Phronesis%20Anima.png" height="35" width="30" /> Phronesis Anima
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Dark%20Thrasher.png" height="35" width="30" /> Dark Thrasher
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Master%20Bamboo%20Sword.png" height="35" width="30" /> Master Bamboo Sword
+
+* Lvl 150 Luminiera Malice
+  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Luminiera%20Malice%20Anima.png" height="35" width="30" /> Luminiera Malice Anima
+  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Colomba.png" height="35" width="30" /> Colomba
+  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Seyfert.png" height="35" width="30" /> Seyfert
 
 ### Event, Event (Token Drawboxes), and Dread Barrage
 * Repeated Runs
