@@ -167,104 +167,105 @@ This is a list of supported missions and their farmable items. Alongside the lis
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mage%20Creed.png" height="35" width="30" /> Mage Creed
 
 ## EX2-2 Time of Judgement
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Evil%20Judge%20Crystal.png" height="35" width="30" /> Evil Judge Crystal
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Pilgrim%20Distinction.png" height="35" width="30" /> Pilgrim Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mage%20Distinction.png" height="35" width="30" /> Mage Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Alchemist%20Distinction.png" height="35" width="30" /> Alchemist Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Monk's%20Distinction.png" height="35" width="30" /> Monk's Distinction
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Keraunos%20Replica.png" height="35" width="30" /> Keraunos Replica
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Faust%20Replica.png" height="35" width="30" /> Faust Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mage%20Distinction.png" height="35" width="30" /> Mage Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Pilgrim%20Distinction.png" height="35" width="30" /> Pilgrim Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Alchemist%20Distinction.png" height="35" width="30" /> Alchemist Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Monk's%20Distinction.png" height="35" width="30" /> Monk's Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Evil%20Judge%20Crystal.png" height="35" width="30" /> Evil Judge Crystal
 
 ## EX2-3 Time of Revelation
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Infernal%20Garnet.png" height="35" width="30" /> Infernal Garnet
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Avenger%20Replica.png" height="35" width="30" /> Avenger Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Hellion%20Gauntlet%20Replica.png" height="35" width="30" /> Hellion Gauntlet Replica
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gladiator%20Distinction.png" height="35" width="30" /> Gladiator Distinction
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Fencer%20Distinction.png" height="35" width="30" /> Fencer Distinction
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Dual%20Wielder%20Distinction.png" height="35" width="30" /> Dual Wielder Distinction
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Forester's%20Distinction.png" height="35" width="30" /> Forester's Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Avenger%20Replica.png" height="35" width="30" /> Avenger Replica
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Hellion%20Gauntlet%20Replica.png" height="35" width="30" /> Hellion Gauntlet Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Infernal%20Garnet.png" height="35" width="30" /> Infernal Garnet
 
 ## EX2-4 Time of Eminence
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Halo%20Light%20Quartz.png" height="35" width="30" /> Halo Light Quartz
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Nirvana%20Replica.png" height="35" width="30" /> Nirvana Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Romulus%20Spear%20Replica.png" height="35" width="30" /> Romulus Spear Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Murakumo%20Replica.png" height="35" width="30" /> Murakumo Replica
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Bandit%20Distinction.png" height="35" width="30" /> Bandit Distinction
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Troubadour%20Distinction.png" height="35" width="30" /> Troubadour Distinction
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mystic%20Distinction.png" height="35" width="30" /> Mystic Distinction
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Shredder%20Distinction.png" height="35" width="30" /> Shredder Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Nirvana%20Replica.png" height="35" width="30" /> Nirvana Replica
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Romulus%20Spear%20Replica.png" height="35" width="30" /> Romulus Spear Replica
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Murakumo%20Replica.png" height="35" width="30" /> Murakumo Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Contractor%20Distinction.png" height="35" width="30" /> Contractor Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Halo%20Light%20Quartz.png" height="35" width="30" /> Halo Light Quartz
 
 ## EX3-2 Rule of the Tundra
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Frozen%20Hell%20Prism.png" height="35" width="30" /> Frozen Hell Prism
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Guardian%20Distinction.png" height="35" width="30" /> Guardian Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Combatant%20Distinction.png" height="35" width="30" /> Combatant Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sword%20Master%20Distinction.png" height="35" width="30" /> Sword Master Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Dragoon's%20Distinction.png" height="35" width="30" /> Dragoon's Distinction
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Skofnung%20Replica.png" height="35" width="30" /> Skofnung Replica
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Langeleik%20Replica.png" height="35" width="30" /> Langeleik Replica
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Kapilavastu%20Replica.png" height="35" width="30" /> Kapilavastu Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Combatant%20Distinction.png" height="35" width="30" /> Combatant Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Guardian%20Distinction.png" height="35" width="30" /> Guardian Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sword%20Master%20Distinction.png" height="35" width="30" /> Sword Master Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Dragoon's%20Distinction.png" height="35" width="30" /> Dragoon's Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Frozen%20Hell%20Prism.png" height="35" width="30" /> Frozen Hell Prism
 
 ## EX3-3 Rule of the Plains
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Horseman's%20Plate.png" height="35" width="30" /> Horseman's Plate
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sharpshooter%20Distinction.png" height="35" width="30" /> Sharpshooter Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Cavalryman%20Distinction.png" height="35" width="30" /> Cavalryman Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gunslinger%20Distinction.png" height="35" width="30" /> Gunslinger Distinction
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Oliver%20Replica.png" height="35" width="30" /> Oliver Replica
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Rosenbogen%20Replica.png" height="35" width="30" /> Rosenbogen Replica
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Misericorde%20Replica.png" height="35" width="30" /> Misericorde Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sharpshooter%20Distinction.png" height="35" width="30" /> Sharpshooter Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gunslinger%20Distinction.png" height="35" width="30" /> Gunslinger Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Cavalryman%20Distinction.png" height="35" width="30" /> Cavalryman Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Longstrider's%20Distinction.png" height="35" width="30" /> Longstrider's Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Horseman's%20Plate.png" height="35" width="30" /> Horseman's Plate
 
 ## EX3-4 Rule of the Twilight
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Phantom%20Demon%20Jewel.png" height="35" width="30" /> Phantom Demon Jewel
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Samurai%20Distinction.png" height="35" width="30" /> Samurai Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ninja%20Distinction.png" height="35" width="30" /> Ninja Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Assassin%20Distinction.png" height="35" width="30" /> Assassin Distinction
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ipetam%20Replica.png" height="35" width="30" /> Ipetam Replica
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Proximo%20Replica.png" height="35" width="30" /> Proximo Replica
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Nebuchad%20Replica.png" height="35" width="30" /> Nebuchad Replica
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Muramasa%20Replica.png" height="35" width="30" /> Muramasa Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Proximo%20Replica.png" height="35" width="30" /> Proximo Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Samurai%20Distinction.png" height="35" width="30" /> Samurai Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Assassin%20Distinction.png" height="35" width="30" /> Assassin Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ninja%20Distinction.png" height="35" width="30" /> Ninja Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Dancer%20Distinction.png" height="35" width="30" /> Dancer Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Phantom%20Demon%20Jewel.png" height="35" width="30" /> Phantom Demon Jewel
 
 ## EX4-2 Amidst the Waves
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Pilgrim%20Distinction.png" height="35" width="30" /> Pilgrim Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mage%20Distinction.png" height="35" width="30" /> Mage Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Alchemist%20Distinction.png" height="35" width="30" /> Alchemist Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mystic%20Distinction.png" height="35" width="30" /> Mystic Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Monk's%20Distinction.png" height="35" width="30" /> Monk's Distinction
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Oliver%20Replica.png" height="35" width="30" /> Oliver Replica
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Langeleik%20Replica.png" height="35" width="30" /> Langeleik Replica
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Romulus%20Spear%20Replica.png" height="35" width="30" /> Romulus Spear Replica
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Proximo%20Replica.png" height="35" width="30" /> Proximo Replica
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Kapilavastu%20Replica.png" height="35" width="30" /> Kapilavastu Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mystic%20Distinction.png" height="35" width="30" /> Mystic Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Pilgrim%20Distinction.png" height="35" width="30" /> Pilgrim Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Alchemist%20Distinction.png" height="35" width="30" /> Alchemist Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mage%20Distinction.png" height="35" width="30" /> Mage Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Monk's%20Distinction.png" height="35" width="30" /> Monk's Distinction
 
 ## EX4-3 Amidst the Petals
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sharpshooter%20Distinction.png" height="35" width="30" /> Sharpshooter Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Samurai%20Distinction.png" height="35" width="30" /> Samurai Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ninja%20Distinction.png" height="35" width="30" /> Ninja Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gunslinger%20Distinction.png" height="35" width="30" /> Gunslinger Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Assassin%20Distinction.png" height="35" width="30" /> Assassin Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Longstrider's%20Distinction.png" height="35" width="30" /> Longstrider's Distinction
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Langeleik%20Replica.png" height="35" width="30" /> Langeleik Replica
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Misericorde%20Replica.png" height="35" width="30" /> Misericorde Replica
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Faust%20Replica.png" height="35" width="30" /> Faust Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Misericorde%20Replica.png" height="35" width="30" /> Misericorde Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Arabesque%20Replica.png" height="35" width="30" /> Arabesque Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ninja%20Distinction.png" height="35" width="30" /> Ninja Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Samurai%20Distinction.png" height="35" width="30" /> Samurai Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sharpshooter%20Distinction.png" height="35" width="30" /> Sharpshooter Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gunslinger%20Distinction.png" height="35" width="30" /> Gunslinger Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Longstrider's%20Distinction.png" height="35" width="30" /> Longstrider's Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Dancer%20Distinction.png" height="35" width="30" /> Dancer Distinction
 
 ## EX4-4 Amidst Severe Cliffs
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gladiator%20Distinction.png" height="35" width="30" /> Gladiator Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Fencer%20Distinction.png" height="35" width="30" /> Fencer Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Combatant%20Distinction.png" height="35" width="30" /> Combatant Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sword%20Master%20Distinction.png" height="35" width="30" /> Sword Master Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Aschallon%20Replica.png" height="35" width="30" /> Aschallon Replica
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Hellion%20Gauntlet%20Replica.png" height="35" width="30" /> Hellion Gauntlet Replica
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Muramasa%20Replica.png" height="35" width="30" /> Muramasa Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Aschallon%20Replica.png" height="35" width="30" /> Aschallon Replica
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Practice%20Drum.png" height="35" width="30" /> Practice Drum
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Combatant%20Distinction.png" height="35" width="30" /> Combatant Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gladiator%20Distinction.png" height="35" width="30" /> Gladiator Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sword%20Master%20Distinction.png" height="35" width="30" /> Sword Master Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Fencer%20Distinction.png" height="35" width="30" /> Fencer Distinction
 
 ## EX4-5 Amidst the Flames
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Guardian%20Distinction.png" height="35" width="30" /> Guardian Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Bandit%20Distinction.png" height="35" width="30" /> Bandit Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Troubadour%20Distinction.png" height="35" width="30" /> Troubadour Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Cavalryman%20Distinction.png" height="35" width="30" /> Cavalryman Distinction
-* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Dragoon's%20Distinction.png" height="35" width="30" /> Dragoon's Distinction
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ipetam%20Replica.png" height="35" width="30" /> Ipetam Replica
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Murakumo%20Replica.png" height="35" width="30" /> Murakumo Replica
 * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Nebuchad%20Replica.png" height="35" width="30" /> Nebuchad Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Proximo%20Replica.png" height="35" width="30" /> Proximo Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Guardian%20Distinction.png" height="35" width="30" /> Guardian Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Cavalryman%20Distinction.png" height="35" width="30" /> Cavalryman Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Bandit%20Distinction.png" height="35" width="30" /> Bandit Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Troubadour%20Distinction.png" height="35" width="30" /> Troubadour Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Dragoon's%20Distinction.png" height="35" width="30" /> Dragoon's Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Contractor%20Distinction.png" height="35" width="30" /> Contractor Distinction
 
 # Omega Raids
 * Lvl 50 Tiamat Omega / Lvl 100 Tiamat Omega Ayr
