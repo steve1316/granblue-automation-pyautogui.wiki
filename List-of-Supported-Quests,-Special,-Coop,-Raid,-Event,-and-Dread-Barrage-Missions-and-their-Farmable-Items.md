@@ -2,56 +2,56 @@
 
 This is a list of supported missions and their farmable items. Alongside the list are the template images, styled 35x30, that are used to match on your screen via OCR operations.
 
-## Quests
-### Port Breeze Archipelago
+# Quests
+## Port Breeze Archipelago
 * Scattered Cargo
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Satin%20Feather.png" height="35" width="30" /> Satin Feather
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Zephyr%20Feather.png" height="35" width="30" /> Zephyr Feather
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Flying%20Sprout.png" height="35" width="30" /> Flying Sprout
 
-### Valtz Duchy
+## Valtz Duchy
 * Lucky Charm Hunt / Special Op's Request
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Fine%20Sand%20Bottle.png" height="35" width="30" /> Fine Sand Bottle
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Untamed%20Flame.png" height="35" width="30" /> Untamed Flame
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Blistering%20Ore.png" height="35" width="30" /> Blistering Ore
 
-### Auguste Isles
+## Auguste Isles
 * Threat to the Fisheries
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Fresh%20Water%20Jug.png" height="35" width="30" /> Fresh Water Jug
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Soothing%20Splash.png" height="35" width="30" /> Soothing Splash
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Glowing%20Coral.png" height="35" width="30" /> Glowing Coral
 
-### Lumacie Archipelago
+## Lumacie Archipelago
 * The Fruit of Lumacie / Whiff of Danger
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Rough%20Stone.png" height="35" width="30" /> Rough Stone
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Swirling%20Amber.png" height="35" width="30" /> Swirling Amber
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Coarse%20Alluvium.png" height="35" width="30" /> Coarse Alluvium
 
-### Albion Citadel
+## Albion Citadel
 * I Challenge You!
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Falcon%20Feather.png" height="35" width="30" /> Falcon Feather
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Spring%20Water%20Jug.png" height="35" width="30" /> Spring Water Jug
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Vermilion%20Stone.png" height="35" width="30" /> Vermilion Stone
 
-### Mist-Shrouded Isle
+## Mist-Shrouded Isle
 * For Whom the Bell Tolls
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Slimy%20Shroom.png" height="35" width="30" /> Slimy Shroom
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Hollow%20Soul.png" height="35" width="30" /> Hollow Soul
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Lacrimosa.png" height="35" width="30" /> Lacrimosa
 
-### Golonzo Island
+## Golonzo Island
 * Golonzo's Battles of Old
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Wheat%20Stalk.png" height="35" width="30" /> Wheat Stalk
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Iron%20Cluster.png" height="35" width="30" /> Iron Cluster
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Olea%20Plant.png" height="35" width="30" /> Olea Plant
 
-### Amalthea Island
+## Amalthea Island
 * The Dungeon Diet
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Indigo%20Fruit.png" height="35" width="30" /> Indigo Fruit
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Foreboding%20Clover.png" height="35" width="30" /> Foreboding Clover
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Blood%20Amber.png" height="35" width="30" /> Blood Amber
 
-### Former Capital Mephorash
+## Former Capital Mephorash
 * Trust Busting Dustup
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sand%20Brick.png" height="35" width="30" /> Sand Brick
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Native%20Reed.png" height="35" width="30" /> Native Reed
@@ -59,214 +59,214 @@ This is a list of supported missions and their farmable items. Alongside the lis
 * Erste Kingdom Episode 4
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Antique%20Cloth.png" height="35" width="30" /> Antique Cloth
 
-### Agastia
+## Agastia
 * Imperial Wanderer's Soul
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Prosperity%20Flame.png" height="35" width="30" /> Prosperity Flame
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Explosive%20Material.png" height="35" width="30" /> Explosive Material
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Steel%20Liquid.png" height="35" width="30" /> Steel Liquid
 
-## Special 
-* Scarlet Trial 
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Fire%20Orb.png" height="35" width="30" /> Fire Orb
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Water%20Orb.png" height="35" width="30" /> Water Orb
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Earth%20Orb.png" height="35" width="30" /> Earth Orb
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Wind%20Orb.png" height="35" width="30" /> Wind Orb
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Light%20Orb.png" height="35" width="30" /> Light Orb
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Dark%20Orb.png" height="35" width="30" /> Dark Orb
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Inferno%20Orb.png" height="35" width="30" /> Inferno Orb
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Frost%20Orb.png" height="35" width="30" /> Frost Orb
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Rumbling%20Orb.png" height="35" width="30" /> Rumbling Orb
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Cyclone%20Orb.png" height="35" width="30" /> Cyclone Orb
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Shining%20Orb.png" height="35" width="30" /> Shining Orb
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Abysm%20Orb.png" height="35" width="30" /> Abysm Orb
+# Special
+## Scarlet Trial 
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Fire%20Orb.png" height="35" width="30" /> Fire Orb
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Water%20Orb.png" height="35" width="30" /> Water Orb
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Earth%20Orb.png" height="35" width="30" /> Earth Orb
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Wind%20Orb.png" height="35" width="30" /> Wind Orb
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Light%20Orb.png" height="35" width="30" /> Light Orb
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Dark%20Orb.png" height="35" width="30" /> Dark Orb
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Inferno%20Orb.png" height="35" width="30" /> Inferno Orb
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Frost%20Orb.png" height="35" width="30" /> Frost Orb
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Rumbling%20Orb.png" height="35" width="30" /> Rumbling Orb
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Cyclone%20Orb.png" height="35" width="30" /> Cyclone Orb
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Shining%20Orb.png" height="35" width="30" /> Shining Orb
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Abysm%20Orb.png" height="35" width="30" /> Abysm Orb
 
-* Cerulean Trial
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Red%20Tome.png" height="35" width="30" /> Red Tome
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Blue%20Tome.png" height="35" width="30" /> Blue Tome
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Brown%20Tome.png" height="35" width="30" /> Brown Tome
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Green%20Tome.png" height="35" width="30" /> Green Tome
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/White%20Tome.png" height="35" width="30" /> White Tome
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Black%20Tome.png" height="35" width="30" /> Black Tome
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Hellfire%20Scroll.png" height="35" width="30" /> Hellfire Scroll
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Flood%20Scroll.png" height="35" width="30" /> Flood Scroll
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Thunder%20Scroll.png" height="35" width="30" /> Thunder Scroll
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gale%20Scroll.png" height="35" width="30" /> Gale Scroll
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Skylight%20Scroll.png" height="35" width="30" /> Skylight Scroll
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Chasm%20Scroll.png" height="35" width="30" /> Chasm Scroll
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Infernal%20Whorl.png" height="35" width="30" /> Infernal Whorl
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Tidal%20Whorl.png" height="35" width="30" /> Tidal Whorl
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Seismic%20Whorl.png" height="35" width="30" /> Seismic Whorl
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Tempest%20Whorl.png" height="35" width="30" /> Tempest Whorl
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Radiant%20Whorl.png" height="35" width="30" /> Radiant Whorl
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Umbral%20Whorl.png" height="35" width="30" /> Umbral Whorl
+## Cerulean Trial
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Red%20Tome.png" height="35" width="30" /> Red Tome
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Blue%20Tome.png" height="35" width="30" /> Blue Tome
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Brown%20Tome.png" height="35" width="30" /> Brown Tome
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Green%20Tome.png" height="35" width="30" /> Green Tome
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/White%20Tome.png" height="35" width="30" /> White Tome
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Black%20Tome.png" height="35" width="30" /> Black Tome
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Hellfire%20Scroll.png" height="35" width="30" /> Hellfire Scroll
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Flood%20Scroll.png" height="35" width="30" /> Flood Scroll
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Thunder%20Scroll.png" height="35" width="30" /> Thunder Scroll
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gale%20Scroll.png" height="35" width="30" /> Gale Scroll
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Skylight%20Scroll.png" height="35" width="30" /> Skylight Scroll
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Chasm%20Scroll.png" height="35" width="30" /> Chasm Scroll
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Infernal%20Whorl.png" height="35" width="30" /> Infernal Whorl
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Tidal%20Whorl.png" height="35" width="30" /> Tidal Whorl
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Seismic%20Whorl.png" height="35" width="30" /> Seismic Whorl
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Tempest%20Whorl.png" height="35" width="30" /> Tempest Whorl
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Radiant%20Whorl.png" height="35" width="30" /> Radiant Whorl
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Umbral%20Whorl.png" height="35" width="30" /> Umbral Whorl
 
-* Violet Trial
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Prism%20Chip.png" height="35" width="30" /> Prism Chip
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Flawed%20Prism.png" height="35" width="30" /> Flawed Prism
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Flawless%20Prism.png" height="35" width="30" /> Flawless Prism
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Rainbow%20Prism.png" height="35" width="30" /> Rainbow Prism
+## Violet Trial
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Prism%20Chip.png" height="35" width="30" /> Prism Chip
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Flawed%20Prism.png" height="35" width="30" /> Flawed Prism
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Flawless%20Prism.png" height="35" width="30" /> Flawless Prism
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Rainbow%20Prism.png" height="35" width="30" /> Rainbow Prism
 
-* Shiny Slime Search!
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/EXP.png" height="35" width="30" /> EXP
+## Shiny Slime Search!
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/EXP.png" height="35" width="30" /> EXP
 
-* Six Dragon Trials
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Red%20Dragon%20Scale.png" height="35" width="30" /> Red Dragon Scale
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Blue%20Dragon%20Scale.png" height="35" width="30" /> Blue Dragon Scale
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Brown%20Dragon%20Scale.png" height="35" width="30" /> Brown Dragon Scale
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Green%20Dragon%20Scale.png" height="35" width="30" /> Green Dragon Scale
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/White%20Dragon%20Scale.png" height="35" width="30" /> White Dragon Scale
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Black%20Dragon%20Scale.png" height="35" width="30" /> Black Dragon Scale
+## Six Dragon Trials
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Red%20Dragon%20Scale.png" height="35" width="30" /> Red Dragon Scale
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Blue%20Dragon%20Scale.png" height="35" width="30" /> Blue Dragon Scale
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Brown%20Dragon%20Scale.png" height="35" width="30" /> Brown Dragon Scale
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Green%20Dragon%20Scale.png" height="35" width="30" /> Green Dragon Scale
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/White%20Dragon%20Scale.png" height="35" width="30" /> White Dragon Scale
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Black%20Dragon%20Scale.png" height="35" width="30" /> Black Dragon Scale
 
-* Showdowns
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Jasper%20Scale.png" height="35" width="30" /> Jasper Scale
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Scorching%20Peak.png" height="35" width="30" /> Scorching Peak
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Infernal%20Garnet.png" height="35" width="30" /> Infernal Garnet
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ifrit%20Anima.png" height="35" width="30" /> Ifrit Anima
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ifrit%20Omega%20Anima.png" height="35" width="30" /> Ifrit Omega Anima
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mourning%20Stone.png" height="35" width="30" /> Mourning Stone
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Crystal%20Spirit.png" height="35" width="30" /> Crystal Spirit
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Frozen%20Hell%20Prism.png" height="35" width="30" /> Frozen Hell Prism
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Cocytus%20Anima.png" height="35" width="30" /> Cocytus Anima
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Cocytus%20Omega%20Anima.png" height="35" width="30" /> Cocytus Omega Anima
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Scrutiny%20Stone.png" height="35" width="30" /> Scrutiny Stone
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Luminous%20Judgment.png" height="35" width="30" /> Luminous Judgment
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Evil%20Judge%20Crystal.png" height="35" width="30" /> Evil Judge Crystal
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Vohu%20Manah%20Anima.png" height="35" width="30" /> Vohu Manah Anima
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Vohu%20Manah%20Omega%20Anima.png" height="35" width="30" /> Vohu Manah Omega Anima
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sagittarius%20Arrowhead.png" height="35" width="30" /> Sagittarius Arrowhead
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sagittarius%20Rune.png" height="35" width="30" /> Sagittarius Rune
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Horseman's%20Plate.png" height="35" width="30" /> Horseman's Plate
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sagittarius%20Anima.png" height="35" width="30" /> Sagittarius Anima
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sagittarius%20Omega%20Anima.png" height="35" width="30" /> Sagittarius Omega Anima
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Solar%20Ring.png" height="35" width="30" /> Solar Ring
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sunlight%20Quartz.png" height="35" width="30" /> Sunlight Quartz
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Halo%20Light%20Quartz.png" height="35" width="30" /> Halo Light Quartz
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Corow%20Anima.png" height="35" width="30" /> Corow Anima
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Corow%20Omega%20Anima.png" height="35" width="30" /> Corow Omega Anima
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Twilight%20Cloth%20Strip.png" height="35" width="30" /> Twilight Cloth Strip
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Shadow%20Silver.png" height="35" width="30" /> Shadow Silver
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Phantom%20Demon%20Jewel.png" height="35" width="30" /> Phantom Demon Jewel
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Diablo%20Anima.png" height="35" width="30" /> Diablo Anima
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Diablo%20Omega%20Anima.png" height="35" width="30" /> Diablo Omega Anima
+## Showdowns
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Jasper%20Scale.png" height="35" width="30" /> Jasper Scale
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Scorching%20Peak.png" height="35" width="30" /> Scorching Peak
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Infernal%20Garnet.png" height="35" width="30" /> Infernal Garnet
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ifrit%20Anima.png" height="35" width="30" /> Ifrit Anima
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ifrit%20Omega%20Anima.png" height="35" width="30" /> Ifrit Omega Anima
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mourning%20Stone.png" height="35" width="30" /> Mourning Stone
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Crystal%20Spirit.png" height="35" width="30" /> Crystal Spirit
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Frozen%20Hell%20Prism.png" height="35" width="30" /> Frozen Hell Prism
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Cocytus%20Anima.png" height="35" width="30" /> Cocytus Anima
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Cocytus%20Omega%20Anima.png" height="35" width="30" /> Cocytus Omega Anima
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Scrutiny%20Stone.png" height="35" width="30" /> Scrutiny Stone
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Luminous%20Judgment.png" height="35" width="30" /> Luminous Judgment
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Evil%20Judge%20Crystal.png" height="35" width="30" /> Evil Judge Crystal
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Vohu%20Manah%20Anima.png" height="35" width="30" /> Vohu Manah Anima
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Vohu%20Manah%20Omega%20Anima.png" height="35" width="30" /> Vohu Manah Omega Anima
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sagittarius%20Arrowhead.png" height="35" width="30" /> Sagittarius Arrowhead
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sagittarius%20Rune.png" height="35" width="30" /> Sagittarius Rune
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Horseman's%20Plate.png" height="35" width="30" /> Horseman's Plate
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sagittarius%20Anima.png" height="35" width="30" /> Sagittarius Anima
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sagittarius%20Omega%20Anima.png" height="35" width="30" /> Sagittarius Omega Anima
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Solar%20Ring.png" height="35" width="30" /> Solar Ring
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sunlight%20Quartz.png" height="35" width="30" /> Sunlight Quartz
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Halo%20Light%20Quartz.png" height="35" width="30" /> Halo Light Quartz
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Corow%20Anima.png" height="35" width="30" /> Corow Anima
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Corow%20Omega%20Anima.png" height="35" width="30" /> Corow Omega Anima
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Twilight%20Cloth%20Strip.png" height="35" width="30" /> Twilight Cloth Strip
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Shadow%20Silver.png" height="35" width="30" /> Shadow Silver
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Phantom%20Demon%20Jewel.png" height="35" width="30" /> Phantom Demon Jewel
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Diablo%20Anima.png" height="35" width="30" /> Diablo Anima
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Diablo%20Omega%20Anima.png" height="35" width="30" /> Diablo Omega Anima
 
-* Extreme Trials
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Hellfire%20Fragment.png" height="35" width="30" /> Hellfire Fragment
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Deluge%20Fragment.png" height="35" width="30" /> Deluge Fragment
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Wasteland%20Fragment.png" height="35" width="30" /> Wasteland Fragment
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Typhoon%20Fragment.png" height="35" width="30" /> Typhoon Fragment
+## Extreme Trials
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Hellfire%20Fragment.png" height="35" width="30" /> Hellfire Fragment
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Deluge%20Fragment.png" height="35" width="30" /> Deluge Fragment
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Wasteland%20Fragment.png" height="35" width="30" /> Wasteland Fragment
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Typhoon%20Fragment.png" height="35" width="30" /> Typhoon Fragment
 
-* Angel Halo
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Angel%20Halo%20Weapons.png" height="35" width="30" /> Angel Halo Weapons
+## Angel Halo
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Angel%20Halo%20Weapons.png" height="35" width="30" /> Angel Halo Weapons
 
-## Coop
-* H3-1 In a Dusk Dream
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/EXP.png" height="35" width="30" /> EXP
+# Coop
+## H3-1 In a Dusk Dream
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/EXP.png" height="35" width="30" /> EXP
 
-* EX1-1 Corridor of Puzzles / EX1-3 Lost in the Dark
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Warrior%20Creed.png" height="35" width="30" /> Warrior Creed
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mage%20Creed.png" height="35" width="30" /> Mage Creed
+## EX1-1 Corridor of Puzzles / EX1-3 Lost in the Dark
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Warrior%20Creed.png" height="35" width="30" /> Warrior Creed
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mage%20Creed.png" height="35" width="30" /> Mage Creed
 
-* EX2-2 Time of Judgement
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Evil%20Judge%20Crystal.png" height="35" width="30" /> Evil Judge Crystal
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Pilgrim%20Distinction.png" height="35" width="30" /> Pilgrim Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mage%20Distinction.png" height="35" width="30" /> Mage Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Alchemist%20Distinction.png" height="35" width="30" /> Alchemist Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Monk's%20Distinction.png" height="35" width="30" /> Monk's Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Keraunos%20Replica.png" height="35" width="30" /> Keraunos Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Faust%20Replica.png" height="35" width="30" /> Faust Replica
+## EX2-2 Time of Judgement
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Evil%20Judge%20Crystal.png" height="35" width="30" /> Evil Judge Crystal
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Pilgrim%20Distinction.png" height="35" width="30" /> Pilgrim Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mage%20Distinction.png" height="35" width="30" /> Mage Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Alchemist%20Distinction.png" height="35" width="30" /> Alchemist Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Monk's%20Distinction.png" height="35" width="30" /> Monk's Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Keraunos%20Replica.png" height="35" width="30" /> Keraunos Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Faust%20Replica.png" height="35" width="30" /> Faust Replica
 
-* EX2-3 Time of Revelation
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Infernal%20Garnet.png" height="35" width="30" /> Infernal Garnet
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gladiator%20Distinction.png" height="35" width="30" /> Gladiator Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Fencer%20Distinction.png" height="35" width="30" /> Fencer Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Dual%20Wielder%20Distinction.png" height="35" width="30" /> Dual Wielder Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Forester's%20Distinction.png" height="35" width="30" /> Forester's Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Avenger%20Replica.png" height="35" width="30" /> Avenger Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Hellion%20Gauntlet%20Replica.png" height="35" width="30" /> Hellion Gauntlet Replica
+## EX2-3 Time of Revelation
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Infernal%20Garnet.png" height="35" width="30" /> Infernal Garnet
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gladiator%20Distinction.png" height="35" width="30" /> Gladiator Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Fencer%20Distinction.png" height="35" width="30" /> Fencer Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Dual%20Wielder%20Distinction.png" height="35" width="30" /> Dual Wielder Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Forester's%20Distinction.png" height="35" width="30" /> Forester's Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Avenger%20Replica.png" height="35" width="30" /> Avenger Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Hellion%20Gauntlet%20Replica.png" height="35" width="30" /> Hellion Gauntlet Replica
 
-* EX2-4 Time of Eminence
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Halo%20Light%20Quartz.png" height="35" width="30" /> Halo Light Quartz
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Bandit%20Distinction.png" height="35" width="30" /> Bandit Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Troubadour%20Distinction.png" height="35" width="30" /> Troubadour Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mystic%20Distinction.png" height="35" width="30" /> Mystic Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Shredder%20Distinction.png" height="35" width="30" /> Shredder Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Nirvana%20Replica.png" height="35" width="30" /> Nirvana Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Romulus%20Spear%20Replica.png" height="35" width="30" /> Romulus Spear Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Murakumo%20Replica.png" height="35" width="30" /> Murakumo Replica
+## EX2-4 Time of Eminence
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Halo%20Light%20Quartz.png" height="35" width="30" /> Halo Light Quartz
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Bandit%20Distinction.png" height="35" width="30" /> Bandit Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Troubadour%20Distinction.png" height="35" width="30" /> Troubadour Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mystic%20Distinction.png" height="35" width="30" /> Mystic Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Shredder%20Distinction.png" height="35" width="30" /> Shredder Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Nirvana%20Replica.png" height="35" width="30" /> Nirvana Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Romulus%20Spear%20Replica.png" height="35" width="30" /> Romulus Spear Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Murakumo%20Replica.png" height="35" width="30" /> Murakumo Replica
 
-* EX3-2 Rule of the Tundra
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Frozen%20Hell%20Prism.png" height="35" width="30" /> Frozen Hell Prism
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Guardian%20Distinction.png" height="35" width="30" /> Guardian Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Combatant%20Distinction.png" height="35" width="30" /> Combatant Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sword%20Master%20Distinction.png" height="35" width="30" /> Sword Master Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Dragoon's%20Distinction.png" height="35" width="30" /> Dragoon's Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Skofnung%20Replica.png" height="35" width="30" /> Skofnung Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Langeleik%20Replica.png" height="35" width="30" /> Langeleik Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Kapilavastu%20Replica.png" height="35" width="30" /> Kapilavastu Replica
+## EX3-2 Rule of the Tundra
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Frozen%20Hell%20Prism.png" height="35" width="30" /> Frozen Hell Prism
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Guardian%20Distinction.png" height="35" width="30" /> Guardian Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Combatant%20Distinction.png" height="35" width="30" /> Combatant Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sword%20Master%20Distinction.png" height="35" width="30" /> Sword Master Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Dragoon's%20Distinction.png" height="35" width="30" /> Dragoon's Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Skofnung%20Replica.png" height="35" width="30" /> Skofnung Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Langeleik%20Replica.png" height="35" width="30" /> Langeleik Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Kapilavastu%20Replica.png" height="35" width="30" /> Kapilavastu Replica
 
-* EX3-3 Rule of the Plains
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Horseman's%20Plate.png" height="35" width="30" /> Horseman's Plate
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sharpshooter%20Distinction.png" height="35" width="30" /> Sharpshooter Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Cavalryman%20Distinction.png" height="35" width="30" /> Cavalryman Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gunslinger%20Distinction.png" height="35" width="30" /> Gunslinger Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Oliver%20Replica.png" height="35" width="30" /> Oliver Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Rosenbogen%20Replica.png" height="35" width="30" /> Rosenbogen Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Misericorde%20Replica.png" height="35" width="30" /> Misericorde Replica
+## EX3-3 Rule of the Plains
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Horseman's%20Plate.png" height="35" width="30" /> Horseman's Plate
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sharpshooter%20Distinction.png" height="35" width="30" /> Sharpshooter Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Cavalryman%20Distinction.png" height="35" width="30" /> Cavalryman Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gunslinger%20Distinction.png" height="35" width="30" /> Gunslinger Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Oliver%20Replica.png" height="35" width="30" /> Oliver Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Rosenbogen%20Replica.png" height="35" width="30" /> Rosenbogen Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Misericorde%20Replica.png" height="35" width="30" /> Misericorde Replica
 
-* EX3-4 Rule of the Twilight
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Phantom%20Demon%20Jewel.png" height="35" width="30" /> Phantom Demon Jewel
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Samurai%20Distinction.png" height="35" width="30" /> Samurai Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ninja%20Distinction.png" height="35" width="30" /> Ninja Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Assassin%20Distinction.png" height="35" width="30" /> Assassin Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ipetam%20Replica.png" height="35" width="30" /> Ipetam Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Proximo%20Replica.png" height="35" width="30" /> Proximo Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Nebuchad%20Replica.png" height="35" width="30" /> Nebuchad Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Muramasa%20Replica.png" height="35" width="30" /> Muramasa Replica
+## EX3-4 Rule of the Twilight
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Phantom%20Demon%20Jewel.png" height="35" width="30" /> Phantom Demon Jewel
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Samurai%20Distinction.png" height="35" width="30" /> Samurai Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ninja%20Distinction.png" height="35" width="30" /> Ninja Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Assassin%20Distinction.png" height="35" width="30" /> Assassin Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ipetam%20Replica.png" height="35" width="30" /> Ipetam Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Proximo%20Replica.png" height="35" width="30" /> Proximo Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Nebuchad%20Replica.png" height="35" width="30" /> Nebuchad Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Muramasa%20Replica.png" height="35" width="30" /> Muramasa Replica
 
-* EX4-2 Amidst the Waves
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Pilgrim%20Distinction.png" height="35" width="30" /> Pilgrim Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mage%20Distinction.png" height="35" width="30" /> Mage Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Alchemist%20Distinction.png" height="35" width="30" /> Alchemist Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mystic%20Distinction.png" height="35" width="30" /> Mystic Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Monk's%20Distinction.png" height="35" width="30" /> Monk's Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Oliver%20Replica.png" height="35" width="30" /> Oliver Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Langeleik%20Replica.png" height="35" width="30" /> Langeleik Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Romulus%20Spear%20Replica.png" height="35" width="30" /> Romulus Spear Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Proximo%20Replica.png" height="35" width="30" /> Proximo Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Kapilavastu%20Replica.png" height="35" width="30" /> Kapilavastu Replica
+## EX4-2 Amidst the Waves
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Pilgrim%20Distinction.png" height="35" width="30" /> Pilgrim Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mage%20Distinction.png" height="35" width="30" /> Mage Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Alchemist%20Distinction.png" height="35" width="30" /> Alchemist Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Mystic%20Distinction.png" height="35" width="30" /> Mystic Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Monk's%20Distinction.png" height="35" width="30" /> Monk's Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Oliver%20Replica.png" height="35" width="30" /> Oliver Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Langeleik%20Replica.png" height="35" width="30" /> Langeleik Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Romulus%20Spear%20Replica.png" height="35" width="30" /> Romulus Spear Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Proximo%20Replica.png" height="35" width="30" /> Proximo Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Kapilavastu%20Replica.png" height="35" width="30" /> Kapilavastu Replica
 
-* EX4-3 Amidst the Petals
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sharpshooter%20Distinction.png" height="35" width="30" /> Sharpshooter Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Samurai%20Distinction.png" height="35" width="30" /> Samurai Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ninja%20Distinction.png" height="35" width="30" /> Ninja Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gunslinger%20Distinction.png" height="35" width="30" /> Gunslinger Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Assassin%20Distinction.png" height="35" width="30" /> Assassin Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Longstrider's%20Distinction.png" height="35" width="30" /> Longstrider's Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Langeleik%20Replica.png" height="35" width="30" /> Langeleik Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Misericorde%20Replica.png" height="35" width="30" /> Misericorde Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Faust%20Replica.png" height="35" width="30" /> Faust Replica
+## EX4-3 Amidst the Petals
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sharpshooter%20Distinction.png" height="35" width="30" /> Sharpshooter Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Samurai%20Distinction.png" height="35" width="30" /> Samurai Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ninja%20Distinction.png" height="35" width="30" /> Ninja Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gunslinger%20Distinction.png" height="35" width="30" /> Gunslinger Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Assassin%20Distinction.png" height="35" width="30" /> Assassin Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Longstrider's%20Distinction.png" height="35" width="30" /> Longstrider's Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Langeleik%20Replica.png" height="35" width="30" /> Langeleik Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Misericorde%20Replica.png" height="35" width="30" /> Misericorde Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Faust%20Replica.png" height="35" width="30" /> Faust Replica
 
-* EX4-4 Amidst Severe Cliffs
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gladiator%20Distinction.png" height="35" width="30" /> Gladiator Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Fencer%20Distinction.png" height="35" width="30" /> Fencer Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Combatant%20Distinction.png" height="35" width="30" /> Combatant Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sword%20Master%20Distinction.png" height="35" width="30" /> Sword Master Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Aschallon%20Replica.png" height="35" width="30" /> Aschallon Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Hellion%20Gauntlet%20Replica.png" height="35" width="30" /> Hellion Gauntlet Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Muramasa%20Replica.png" height="35" width="30" /> Muramasa Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Practice%20Drum.png" height="35" width="30" /> Practice Drum
+## EX4-4 Amidst Severe Cliffs
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Gladiator%20Distinction.png" height="35" width="30" /> Gladiator Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Fencer%20Distinction.png" height="35" width="30" /> Fencer Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Combatant%20Distinction.png" height="35" width="30" /> Combatant Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Sword%20Master%20Distinction.png" height="35" width="30" /> Sword Master Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Aschallon%20Replica.png" height="35" width="30" /> Aschallon Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Hellion%20Gauntlet%20Replica.png" height="35" width="30" /> Hellion Gauntlet Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Muramasa%20Replica.png" height="35" width="30" /> Muramasa Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Practice%20Drum.png" height="35" width="30" /> Practice Drum
 
-* EX4-5 Amidst the Flames
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Guardian%20Distinction.png" height="35" width="30" /> Guardian Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Bandit%20Distinction.png" height="35" width="30" /> Bandit Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Troubadour%20Distinction.png" height="35" width="30" /> Troubadour Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Cavalryman%20Distinction.png" height="35" width="30" /> Cavalryman Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Dragoon's%20Distinction.png" height="35" width="30" /> Dragoon's Distinction
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ipetam%20Replica.png" height="35" width="30" /> Ipetam Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Murakumo%20Replica.png" height="35" width="30" /> Murakumo Replica
-  * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Nebuchad%20Replica.png" height="35" width="30" /> Nebuchad Replica
+## EX4-5 Amidst the Flames
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Guardian%20Distinction.png" height="35" width="30" /> Guardian Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Bandit%20Distinction.png" height="35" width="30" /> Bandit Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Troubadour%20Distinction.png" height="35" width="30" /> Troubadour Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Cavalryman%20Distinction.png" height="35" width="30" /> Cavalryman Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Dragoon's%20Distinction.png" height="35" width="30" /> Dragoon's Distinction
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ipetam%20Replica.png" height="35" width="30" /> Ipetam Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Murakumo%20Replica.png" height="35" width="30" /> Murakumo Replica
+* <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Nebuchad%20Replica.png" height="35" width="30" /> Nebuchad Replica
 
-## Raid
+# Omega Raids
 * Lvl 50 Tiamat Omega / Lvl 100 Tiamat Omega Ayr
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Tiamat%20Omega.png" height="35" width="30" /> Tiamat Omega
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Tiamat%20Anima.png" height="35" width="30" /> Tiamat Anima
@@ -321,6 +321,7 @@ This is a list of supported missions and their farmable items. Alongside the lis
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Celeste%20Horn%20Omega.png" height="35" width="30" /> Celeste Horn Omega
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Celeste%20Zaghnal%20Omega.png" height="35" width="30" /> Celeste Zaghnal Omega
 
+# Omega II HL Raids
 * Lvl 120 Shiva
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Shiva%20Anima.png" height="35" width="30" /> Shiva Anima
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Shiva%20Omega%20Anima.png" height="35" width="30" /> Shiva Omega Anima
@@ -369,6 +370,7 @@ This is a list of supported missions and their farmable items. Alongside the lis
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Abyss%20Gaze.png" height="35" width="30" /> Abyss Gaze
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Zechariah.png" height="35" width="30" /> Zechariah
 
+# Primarch Raids
 * Lvl 100 Michael
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Michael%20Anima.png" height="35" width="30" /> Michael Anima
 
@@ -381,9 +383,11 @@ This is a list of supported missions and their farmable items. Alongside the lis
 * Lvl 100 Raphael
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Raphael%20Anima.png" height="35" width="30" /> Raphael Anima
 
+# Story Raids
 * Lvl 110 Rose Queen
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Rose%20Petal.png" height="35" width="30" /> Rose Petal
 
+# Nightmare Raids
 * Lvl 100 Grand Order
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Azure%20Feather.png" height="35" width="30" /> Azure Feather
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Heavenly%20Horn.png" height="35" width="30" /> Heavenly Horn
@@ -395,6 +399,7 @@ This is a list of supported missions and their farmable items. Alongside the lis
 * Lvl 150 Proto Bahamut
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Primeval%20Horn.png" height="35" width="30" /> Primeval Horn
 
+# Tier 1 Summon Raids
 * Lvl 100 Twin Elements / Lvl 120 Twin Elements
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Twin%20Elements%20Anima.png" height="35" width="30" /> Twin Elements Anima
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Twin%20Elements%20Omega%20Anima.png" height="35" width="30" /> Twin Elements Omega Anima
@@ -431,6 +436,7 @@ This is a list of supported missions and their farmable items. Alongside the lis
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Ancient%20Cortana.png" height="35" width="30" /> Ancient Cortana
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Cortana.png" height="35" width="30" /> Cortana
 
+# Tier 2 Summon Raids
 * Lvl 100 Athena
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Athena%20Anima.png" height="35" width="30" /> Athena Anima
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Athena%20Omega%20Anima.png" height="35" width="30" /> Athena Omega Anima
@@ -467,6 +473,7 @@ This is a list of supported missions and their farmable items. Alongside the lis
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Obscuritas.png" height="35" width="30" /> Obscuritas
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Phantasmas.png" height="35" width="30" /> Phantasmas
 
+# Tier 3 Summon Raids
 * Lvl 120 Prometheus
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Prometheus%20Anima.png" height="35" width="30" /> Prometheus Anima
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Fire%20of%20Prometheus.png" height="35" width="30" /> Fire of Prometheus
@@ -497,6 +504,7 @@ This is a list of supported missions and their farmable items. Alongside the lis
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Hermanubis.png" height="35" width="30" /> Hermanubis
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Scales%20of%20Dominion.png" height="35" width="30" /> Scales of Dominion
 
+# Six-Dragon Raids
 * Lvl 200 Wilnas
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Wilnas's%20Finger.png" height="35" width="30" /> Wilnas's Finger
 
@@ -515,6 +523,7 @@ This is a list of supported missions and their farmable items. Alongside the lis
 * Lvl 200 Fediel
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Fediel's%20Spine.png" height="35" width="30" /> Fediel's Spine
 
+# Impossible Malice Raids
 * Lvl 150 Tiamat Malice
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Tiamat%20Malice%20Anima.png" height="35" width="30" /> Tiamat Malice Anima
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Hatsoii%C5%82ha%C5%82.png" height="35" width="30" /> Hatsoiiłhał
@@ -535,7 +544,7 @@ This is a list of supported missions and their farmable items. Alongside the lis
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Colomba.png" height="35" width="30" /> Colomba
   * <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Seyfert.png" height="35" width="30" /> Seyfert
 
-### Event, Event (Token Drawboxes), and Dread Barrage
+# Event, Event (Token Drawboxes), and Dread Barrage
 * Repeated Runs
 
 * For Dread Barrage
