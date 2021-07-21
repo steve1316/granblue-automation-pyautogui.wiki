@@ -1,4 +1,4 @@
-> Last Updated March 2, 2021
+> Last updated March 2, 2021
 
 # Combat Scripting Documentation and Examples
 So you want to create your own combat script to use in specific situations like in certain quests and raids? Then you have come to the right place!
