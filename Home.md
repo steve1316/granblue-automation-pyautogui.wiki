@@ -1,3 +1,5 @@
+> Last updated Feb 21, 2021
+
 # Welcome!
 
 The purpose of this wiki is to provide more detailed documentation on the program and to provide common use cases and examples on how to use/design your own combat scripts suited to your needs.
