@@ -1,3 +1,5 @@
+> Last Updated January 31, 2021
+
 # Selectable Summons
 This page will contain a list of selectable summons that the program currently supports. The GUI already has this list but in the case that you want to farm Dimensional Halo and want to make sure that you want a different summon for that fight, then this page will come in handy.
 
