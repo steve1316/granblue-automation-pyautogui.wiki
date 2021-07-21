@@ -1,4 +1,4 @@
-> Last Updated July 20, 2021
+> Last updated July 20, 2021
 
 ## Instructions for the Raid component of this application (optional, only if you want to farm Raids)
 In order to get a Twitter Developer account, you need a Twitter account. Recommended to use the one bound to your GBF account just to keep it all in one place.
