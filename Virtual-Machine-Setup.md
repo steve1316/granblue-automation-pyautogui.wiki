@@ -1,4 +1,4 @@
-> Last Updated July 20, 2021
+> Last updated July 20, 2021
 
 ## Instructions on how to get this working on VMWare Workstation Player or a similar virtual machine
 1. Download and install VMWare Workstation Player.
