@@ -1,4 +1,4 @@
-> Last Updated March 28, 2021
+> Last updated March 28, 2021
 
 # List of Supported Quests, Special, Coop, Raid, Event, and Dread Barrage Missions and their Farmable Items
 
