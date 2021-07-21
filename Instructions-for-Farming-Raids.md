@@ -1,4 +1,4 @@
-> Last updated July 20, 2021
+> Last updated July 21, 2021
 
 ## Instructions for the Raid component of this application (optional, only if you want to farm Raids)
 In order to get a Twitter Developer account, you need a Twitter account. Recommended to use the one bound to your GBF account just to keep it all in one place.
@@ -25,6 +25,9 @@ The application will allow the users to look up tweets made in the past 24 hours
 9. Once you get accepted, head over to https://developer.twitter.com/en/portal/dashboard and click on "Projects & Apps" on the left sidebar and click on "+ Create App".
 10.  Give a name to your app. For example, mine is called `GBF Battle ID Finder` and click "Complete".
 11.  Now click on "App Settings" at the bottom. Then click on "Keys and tokens" at the top.
-12.  Click "Regenerate" for Consumer Keys and copy the API key and the API key secret into their respective places in config.ini in the root of the project folder. After that, click "Yes, I saved them".
-13.  Now click "Generate" for "Access token & secret". Again, copy these 2 tokens into their respective places in config.ini and after that, click "Yes, I saved them".
+12.  Click "Regenerate" for Consumer Keys and copy the API key and the API key secret into their respective places in ```config.ini``` in the root of the project folder. After that, click "Yes, I saved them".
+13.  Now click "Generate" for "Access token & secret". Again, copy these 2 tokens into their respective places in ```config.ini``` and after that, click "Yes, I saved them".
 14.  After that, the bot is now ready to access the Twitter API to look for raids.
+
+## Instructions for Android version of Granblue Automation
+Literally the same steps as above. ```config.ini``` is ```config.yaml``` for the Android version and the fields to place the API keys and tokens are also similar in naming.
