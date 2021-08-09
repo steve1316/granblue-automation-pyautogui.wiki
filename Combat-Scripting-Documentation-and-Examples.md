@@ -1,4 +1,4 @@
-> Last updated March 2, 2021
+> Last updated August 8, 2021
 
 # Combat Scripting Documentation and Examples
 So you want to create your own combat script to use in specific situations like in certain quests and raids? Then you have come to the right place!
@@ -16,6 +16,7 @@ Turn 1:
     character1.useSkill(2).useSkill(1)
     character3.useSkill(2)
     summon(6)
+    targetEnemy(2)
     character1.useSkill(3)
 end
 
@@ -41,6 +42,8 @@ end
 * `character#.useSkill(#).useSkill(#)...` The targeted character will use their skills in order from left to right. So in the example above, character 4 will use their 4th skill, then their 3rd skill, and finally their 1st skill.
 
 * `summon(#)` Invoke the summon in positions 1, 2, 3, 4, 5 or 6.
+
+* `targetEnemy(#)` Choose the targeted enemy at positions 1, 2 or 3 on the screen. Useful for farming Xuanwu during ROTB by selecting the 2nd target.
 
 * `exit` Signal the program to leave the Raid without retreating. Used commonly while farming multiple Raids at the same time.
 
