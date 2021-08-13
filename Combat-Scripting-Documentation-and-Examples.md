@@ -1,4 +1,4 @@
-> Last updated August 8, 2021
+> Last updated August 13, 2021
 
 # Combat Scripting Documentation and Examples
 So you want to create your own combat script to use in specific situations like in certain quests and raids? Then you have come to the right place!
@@ -62,6 +62,19 @@ end
 
 * `tweetBackup` Requests backup via Twitter.
 
+```
+// Farming VH Slimes
+Turn 1:
+    character1.useSkill(1) // Awaken Purity Blade
+    back
+end
+
+Turn 2:
+    character4.useSkill(3) // Sarasa
+end
+```
+* `back` Bot clicks the Back button to move to the next wave. This expedites farming VH Slimes where the MC awakens Purity Blade on Turn 1, hits the Back button, then Sarasa uses her 3rd skill to end the battle. `Note: "back" advances the internal Turn Number by 1 so any further commands needs to be placed in the next subsequent Turn block.`
+
 ## Common Use Cases
 
 * I want to one-punch raids in Turn 1 and then leave in order to continue looking for more Raids.
@@ -119,5 +132,18 @@ Turn 1:
     character1.useSkill(1)
     character3.useSkill(1)
     enableFullAuto
+end
+```
+
+* I want to farm VH Slimes very quickly.
+```
+// Farming VH Slimes
+Turn 1:
+    character1.useSkill(1) // Awaken Purity Blade
+    back
+end
+
+Turn 2:
+    character4.useSkill(3) // Sarasa
 end
 ```
