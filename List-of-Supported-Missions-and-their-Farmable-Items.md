@@ -455,9 +455,6 @@ This is a list of supported missions and their farmable items. Alongside the lis
     -   <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Champion%20Merit.png" height="35" width="30" /> Champion Merit
     -   <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Horn%20of%20Bahamut.png" height="35" width="30" /> Horn of Bahamut
 
--   Lvl 150 Proto Bahamut
-    -   <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Primeval%20Horn.png" height="35" width="30" /> Primeval Horn
-
 # Tier 1 Summon Raids
 
 -   Lvl 100 Twin Elements / Lvl 120 Twin Elements
@@ -611,6 +608,10 @@ This is a list of supported missions and their farmable items. Alongside the lis
 -   Lvl 110 Rose Queen
 
     -   <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Rose%20Petal.png" height="35" width="30" /> Rose Petal
+
+-   Lvl 150 Proto Bahamut
+
+    -   <img src="https://raw.githubusercontent.com/steve1316/granblue-automation-pyautogui/main/images/items/Primeval%20Horn.png" height="35" width="30" /> Primeval Horn
 
 -   Lvl 150 Ultimate Bahamut
 
