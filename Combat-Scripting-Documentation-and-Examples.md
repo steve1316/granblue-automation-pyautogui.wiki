@@ -1,4 +1,4 @@
-> Last updated August 13, 2021
+> Last updated September 8, 2021
 
 # Combat Scripting Documentation and Examples
 So you want to create your own combat script to use in specific situations like in certain quests and raids? Then you have come to the right place!
@@ -18,6 +18,7 @@ Turn 1:
     summon(6)
     targetEnemy(2)
     character1.useSkill(3)
+    character3.useSkill(3).target(1)
 end
 
 Turn 5:
@@ -40,6 +41,8 @@ end
 * `character#.useSkill(#)` The targeted character will use their skill in positions 1, 2, 3 or 4.
 
 * `character#.useSkill(#).useSkill(#)...` The targeted character will use their skills in order from left to right. So in the example above, character 4 will use their 4th skill, then their 3rd skill, and finally their 1st skill.
+
+* `character#.useSkill(#).target(#)` Choose the targeted character at positions 1, 2, 3, 4, 5 or 6 starting from left to right, top to bottom. Useful for characters like Noa and Andira.
 
 * `summon(#)` Invoke the summon in positions 1, 2, 3, 4, 5 or 6.
 
