@@ -24,6 +24,7 @@ end
 Turn 5:
     # Commands for Turn 5 go here.
     summon(5)
+    reload
 end
 
 Turn 10:
@@ -47,6 +48,8 @@ end
 * `summon(#)` Invoke the summon in positions 1, 2, 3, 4, 5 or 6.
 
 * `targetEnemy(#)` Choose the targeted enemy at positions 1, 2 or 3 on the screen. Useful for farming Xuanwu during ROTB by selecting the 2nd target.
+
+* `reload` This command will press the "Attack" button and will wait until the "Cancel" button to disappear. Once it does or after 10 seconds has passed, bot will reload the page.
 
 * `exit` Signal the program to leave the Raid without retreating. Used commonly while farming multiple Raids at the same time.
 
