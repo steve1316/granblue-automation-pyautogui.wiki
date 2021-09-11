@@ -1,4 +1,4 @@
-> Last updated September 8, 2021
+> Last updated September 10, 2021
 
 # Combat Scripting Documentation and Examples
 So you want to create your own combat script to use in specific situations like in certain quests and raids? Then you have come to the right place!
@@ -28,6 +28,7 @@ Turn 5:
 end
 
 Turn 10:
+    quickSummon
     exit
 end
 ```
@@ -46,6 +47,8 @@ end
 * `character#.useSkill(#).target(#)` Choose the targeted character at positions 1, 2, 3, 4, 5 or 6 starting from left to right, top to bottom. Useful for characters like Noa and Andira.
 
 * `summon(#)` Invoke the summon in positions 1, 2, 3, 4, 5 or 6.
+
+* `quickSummon` Invoke your summon that is set to be your "Quick Summon".
 
 * `targetEnemy(#)` Choose the targeted enemy at positions 1, 2 or 3 on the screen. Useful for farming Xuanwu during ROTB by selecting the 2nd target.
 
