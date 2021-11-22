@@ -1,4 +1,4 @@
-> Last updated September 10, 2021
+> Last updated November 21, 2021
 
 # Combat Scripting Documentation and Examples
 So you want to create your own combat script to use in specific situations like in certain quests and raids? Then you have come to the right place!
@@ -62,6 +62,8 @@ Turn 5:
     tweetBackup
     enableFullAuto // Or enableSemiAuto
 end
+
+repeatManualAttackAndReload
 ```
 * `enableFullAuto` Enables Full Auto for the rest of the fight. Note that every command after `enableFullAuto` will be ignored as the program will let the game's logic take over from here. The program will now wait until the user reaches the Quest Results Screen or the party is wiped. In the event that it failed to enable Full Auto, it will fallback to enabling Semi Auto instead.
 
@@ -70,6 +72,8 @@ end
 * `requestBackup` Requests backup without Twitter.
 
 * `tweetBackup` Requests backup via Twitter.
+
+* `repeatManualAttackAndReload` Bypasses the bot's automatic attempt at enabling Full/Semi Auto at the end of reading the combat script and will proceed to manually press the Attack button and reload (if the mission supports it) until combat ends. This command can be placed both inside the Turn block or outside.
 
 ```
 // Farming VH Slimes
