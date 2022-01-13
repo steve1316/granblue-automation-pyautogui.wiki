@@ -34,4 +34,4 @@ The application will allow the users to look up tweets made in the past 24 hours
 > Note: If you created this account after November 15, 2021 then look at the notice at the top of the page for additional steps to fully complete the process before using the bot to farm Raids.
 
 ## Instructions for Android version of Granblue Automation
-Literally the same steps as above but their respective fields are located in ```settings.json``` for the Android version and the fields to place the API keys and tokens are also the same in naming.
+Literally the same steps as above but the `settings.json` is located in your internal storage's `Android/data/com.steve1316.granblue_automation_android/files/` folder after booting up the application for the first time. The fields to place the API keys and tokens are also the same in naming.
