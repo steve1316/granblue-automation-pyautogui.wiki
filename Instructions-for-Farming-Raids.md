@@ -1,4 +1,4 @@
-> Last updated December 29, 2021
+> Last updated January 13, 2022
 
 > NOTICE: If you created your Twitter Developer account before November 15, 2021 then you do not need to apply for elevated access to actually use the Twitter API as it is already given to you. If not and you created it after this date, then you need to manually apply for elevated access to use the Twitter API for the bot. It should be located in your dev dashboard in the Twitter Developer website.
 
@@ -34,4 +34,4 @@ The application will allow the users to look up tweets made in the past 24 hours
 > Note: If you created this account after November 15, 2021 then look at the notice at the top of the page for additional steps to fully complete the process before using the bot to farm Raids.
 
 ## Instructions for Android version of Granblue Automation
-Literally the same steps as above but their respective fields are located in ```config.json``` for the Android version and the fields to place the API keys and tokens are also similar in naming.
+Literally the same steps as above but their respective fields are located in ```settings.json``` for the Android version and the fields to place the API keys and tokens are also the same in naming.
