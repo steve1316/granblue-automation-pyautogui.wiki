@@ -61,11 +61,17 @@ The following are the supported keywords that you can use to craft your own comb
 
     -   `character#.useSkill(#).target(#)` Choose the targeted character at positions 1, 2, 3, 4, 5 or 6 starting from left to right, top to bottom. Useful for characters like Noa and Andira.
 
+    -   `character#.useSkill(#).wait(#)` After executing the skill, wait X amount of seconds to potentially compensate for lag and long skill animations. Can be used together with the `.target(#)` like this: `character#.useSkill(#).target(#).wait(#)`
+
 ### Summon
 
 -   `summon(#)` Invoke the summon in positions 1, 2, 3, 4, 5 or 6.
 
+    -   `summon(#).wait(#)` After invoking the summon, wait X amount of seconds to potentially compensate for lag and long summon animations.
+
 -   `quickSummon` Invoke your summon that is set to be your "Quick Summon".
+
+    -   `quickSummon.wait(#)` After invoking the quick summon, wait X amount of seconds to potentially compensate for lag and long summon animations.
 
 ### Targeting
 
