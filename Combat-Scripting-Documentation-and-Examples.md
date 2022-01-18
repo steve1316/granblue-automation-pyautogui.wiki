@@ -1,4 +1,4 @@
-> Last updated January 13, 2022
+> Last updated January 17, 2022
 
 # Combat Scripting Documentation and Examples
 
@@ -77,7 +77,7 @@ The following are the supported keywords that you can use to craft your own comb
 
 -   `enableSemiAuto` (\*) Enables Semi Auto for the rest of the fight. The same logic that applies to `enableFullAuto` applies for this command as well. In the event that it failed to enable Semi Auto, it will fallback to enabling Full Auto instead.
 
--   `repeatManualAttackAndReload` (\*) (Does not exist for GAA yet) Bypasses the bot's automatic attempt at enabling Full/Semi Auto at the end of reading the combat script and will proceed to manually press the Attack button and reload (if the mission supports it) until combat ends. This command can be placed both inside the Turn block or outside.
+-   `repeatManualAttackAndReload` (\*) Bypasses the bot's automatic attempt at enabling Full/Semi Auto at the end of reading the combat script and will proceed to manually press the Attack button and reload (if the mission supports it) until combat ends. This command can be placed both inside the Turn block or outside.
 
 ### Raid-like Commands
 
