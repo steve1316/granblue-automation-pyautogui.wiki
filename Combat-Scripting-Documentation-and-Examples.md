@@ -1,4 +1,4 @@
-> Last updated January 17, 2022
+> Last updated February 2, 2022
 
 # Combat Scripting Documentation and Examples
 
@@ -98,6 +98,8 @@ The following are the supported keywords that you can use to craft your own comb
 ### Misc Commands
 
 -   `back` Bot clicks the Back button to move to the next wave. This expedites farming VH Slimes where the MC awakens Purity Blade on Turn 1, hits the Back button, then Sarasa uses her 3rd skill to end the battle. `Note: "back" advances the internal Turn Number by 1 so any further commands needs to be placed in the next subsequent Turn block.`
+
+-   `attackback` Bot presses the Attack button and then the Back button right afterwards. This will advance the Turn number by 1. Useful to farm Fragments from Elemental Treasure Quests if you can kill the wave with just 1 auto-attack per wave.
 
 ## Common Use Cases
 
