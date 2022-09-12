@@ -1,4 +1,4 @@
-> Last updated February 2, 2022
+> Last updated September 12, 2022
 
 # Combat Scripting Documentation and Examples
 
@@ -94,6 +94,20 @@ The following are the supported keywords that you can use to craft your own comb
 -   `requestBackup` Requests backup without Twitter.
 
 -   `tweetBackup` Requests backup via Twitter.
+
+### Item Commands
+
+-   `useGreenPotion.target(#)` This command will use a Green Potion on the targeted character at positions 1, 2, 3, 4, 5 or 6 starting from left to right, top to bottom.
+
+-   `useBluePotion` This command will use a Blue Potion.
+
+-   `useFullElixir` This command will use a Full Elixir.
+
+-   `useSupportPotion` This command will use a Support Potion.
+
+-   `useClarityHerb.target(#)` This command will use a Clarity Herb on the targeted character at positions 1, 2, 3, 4, 5 or 6 starting from left to right, top to bottom.
+
+-   `useRevivalPotion` This command will use a Revival Potion.
 
 ### Misc Commands
 
