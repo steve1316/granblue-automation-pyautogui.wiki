@@ -1,6 +1,4 @@
-> Last updated January 13, 2022
-
-> NOTICE: If you created your Twitter Developer account before November 15, 2021 then you do not need to apply for elevated access to actually use the Twitter API as it is already given to you. If not and you created it after this date, then you need to manually apply for elevated access to use the Twitter API for the bot. It should be located in your dev dashboard in the Twitter Developer website.
+> Last updated November 01, 2022
 
 ## Instructions for the Raid component of this application (optional, only if you want to farm Raids)
 In order to get a Twitter Developer account, you need a Twitter account.
@@ -24,14 +22,13 @@ The application will allow the users to look up tweets made in the past 24 hours
 8. Once you verify the email sent to you, either two things will happen:
    - You get accepted immediately and can get started on Step 9.
    - You have to wait for Twitter to approve your application.
-9. Once you get accepted, head over to https://developer.twitter.com/en/portal/dashboard and click on "Projects & Apps" on the left sidebar and click on "+ Create App".
-10.  Give a name to your app. For example, mine is called `GBF Battle ID Finder` and click "Complete".
-11.  Now click on "App Settings" at the bottom. Then click on "Keys and tokens" at the top.
-12.  Click "Regenerate" for Consumer Keys and copy the API key and the API key secret into their respective places in the Extra Settings page for the program in their respective fields. After that, click "Yes, I saved them".
-13.  Now click "Generate" for "Access token & secret". Again, copy these 2 tokens into their respective places and after that, click "Yes, I saved them".
-14.  After that, the bot is now ready to access the Twitter API to look for raids.
-
-> Note: If you created this account after November 15, 2021 then look at the notice at the top of the page for additional steps to fully complete the process before using the bot to farm Raids.
+9. Once you get accepted, head over to https://developer.twitter.com/en/portal/products and apply for `Elevated` if you do not already have it. This is for the purposes of giving you a higher `Usage Cap` when using API V2. If using API v1.1, there is no cap.
+10. Now head over to https://developer.twitter.com/en/portal/projects-and-apps. Now create a App in either one category or both:
+   - If you want to use API V2 for real-time streaming of the raid codes: Create a Project under the `Elevated` section. Choose `Development` as the App Environment and save the `Bearer Token` into Granblue Automation. The field to do that will appear when you enable the checkbox to use API V2 in the Extra Settings page.
+       - This comes with the con of having a 2 million usage cap. Each tweet found from the real-time streaming counts as 1.
+   - If you want to use API V1.1 for unlimited usage but not real-time searching of the raid codes: Create the app under the `Standalone Apps` section and save the `API Key and Secret` and `Access Token and Secret` into Granblue Automation. The fields to do that will appear when you disable the checkbox to use API V2 in the Extra Settings page.
+       - V1.1 is being deprecated by Twitter so if it stops working, we all may need to migrate to V2.
+11. You should be good to go for raid farming.
 
 ## Instructions for Android version of Granblue Automation
 Literally the same steps as above but the `settings.json` is located in your internal storage's `Android/data/com.steve1316.granblue_automation_android/files/` folder after booting up the application for the first time. The fields to place the API keys and tokens are also the same in naming.
