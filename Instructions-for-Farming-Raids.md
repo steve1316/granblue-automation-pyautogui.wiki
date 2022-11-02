@@ -1,5 +1,7 @@
 > Last updated November 01, 2022
 
+> V1.1 for manual not real-time searching of room codes but unlimited usage. V2 for real-time streaming of room codes but limited usage.
+
 ## Instructions for the Raid component of this application (optional, only if you want to farm Raids)
 In order to get a Twitter Developer account, you need a Twitter account.
 1. Head to https://developer.twitter.com/en/apply-for-access and click "Apply for a developer account".
