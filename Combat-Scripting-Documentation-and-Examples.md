@@ -63,15 +63,20 @@ The following are the supported keywords that you can use to craft your own comb
 
     -   `character#.useSkill(#).wait(#)` After executing the skill, wait X amount of seconds to potentially compensate for lag and long skill animations. Can be used together with the `.target(#)` like this: `character#.useSkill(#).target(#).wait(#)`
 
+    -   `character#.useSkill(#).attack` After executing the skill, skip the process of clicking the Back button to reset back to its default state and just click the Attack button. This will end the Turn and move on to the next Turn block, if any are left.
+
 ### Summon
 
 -   `summon(#)` Invoke the summon in positions 1, 2, 3, 4, 5 or 6.
 
     -   `summon(#).wait(#)` After invoking the summon, wait X amount of seconds to potentially compensate for lag and long summon animations.
 
+    -   `summon(#).attack` After invoking the summon, skip the process of clicking the Back button to reset back to its default state and just click the Attack button. This will end the Turn and move on to the next Turn block, if any are left.
+
 -   `quickSummon` Invoke your summon that is set to be your "Quick Summon".
 
     -   `quickSummon.wait(#)` After invoking the quick summon, wait X amount of seconds to potentially compensate for lag and long summon animations.
+    -   `quickSummon.attack` After invoking the quick summon, skip the process of clicking the Back button to reset back to its default state and just click the Attack button. This will end the Turn and move on to the next Turn block, if any are left.
 
 ### Targeting
 
