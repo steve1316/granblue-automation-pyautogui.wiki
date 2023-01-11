@@ -20,6 +20,8 @@ pip install -r requirements.txt
 > Something along the lines of "could not find any instance of Visual Studio"
 1. Install [Visual Studio 2019 Community](https://learn.microsoft.com/en-us/visualstudio/releases/2019/release-notes) and select `Desktop development with C++`. Then run the install command again.
 ![wordpad_WPxzm7pXsi](https://user-images.githubusercontent.com/18709555/211752454-a86468b9-3d00-49dd-8895-bbae8b8c2bba.png)
+> Nothing shows up when running the .exe file.
+1. [Microsoft Edge WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) was not installed yet from Step 5 in the Prerequisites section above.
 > Something along the lines of "AttributeError: partially initialized module 'cv2' has no attribute 'gapi_wip_gst_GStreamerPipeline' (most likely due to a circular import)"
 1. Try running the following commands instead:
 ```
