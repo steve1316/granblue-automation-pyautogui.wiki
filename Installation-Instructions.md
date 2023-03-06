@@ -28,5 +28,5 @@ pip install -r requirements.txt
 pip install --upgrade pip setuptools wheel --user
 pip install opencv-python
 pip install -r requirements.txt
-pip install "opencv-python-headless<4.3"
+pip install "opencv-python-headless<4.3" // Or do pip install opencv-python-headless==4.5.4.60 if this line did not fix the issue.
 ```
