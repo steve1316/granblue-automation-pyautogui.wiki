@@ -17,7 +17,7 @@ pip install -r requirements.txt
 # Common Problems
 > MemoryError while running the install command in a Virtual Machine.
 1. From user reports, increasing RAM for the virtual machine to 16GB will allow the installation to finish. Then you can drop it back down to 8GB afterwards.
-> Something along the lines of "could not find any instance of Visual Studio"
+> Something along the lines of "could not find any instance of Visual Studio" or any mention of the words "Visual Studio"
 1. Install [Visual Studio 2019 Community](https://learn.microsoft.com/en-us/visualstudio/releases/2019/release-notes) and select `Desktop development with C++`. Then run the install command again.
 ![wordpad_WPxzm7pXsi](https://user-images.githubusercontent.com/18709555/211752454-a86468b9-3d00-49dd-8895-bbae8b8c2bba.png)
 > Nothing shows up when running the .exe file.
